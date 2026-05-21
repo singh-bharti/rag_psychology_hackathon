@@ -1,0 +1,6 @@
+pypdf
+faiss-cpu
+ollama
+numpy
+pandas
+tqdm
